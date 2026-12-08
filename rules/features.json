@@ -1,0 +1,68 @@
+[
+  {
+    "id": "min-shutter",
+    "label": "ISO AUTO 最小快门",
+    "status": "known-hidden",
+    "pattern": "ISO[ _]*AUTO[ _]*MIN[ _]*SHUTTER|ISOAutoMinShutter|ISO AUTO Min\\. SS"
+  },
+  {
+    "id": "wifi-band",
+    "label": "Wi-Fi 频带选择",
+    "status": "known-hidden",
+    "pattern": "WiFi[ _-]*Freq(?:uency)?[ _-]*Band|Frequency[ _-]*(?:Band|Setting)|Wlan[ _-]*Band|WiFiBand|[25](?:\\.4)?[ _-]*GHz"
+  },
+  {
+    "id": "proxy",
+    "label": "代理录制",
+    "status": "documented",
+    "pattern": "Proxy[ _]*Record(?:ing)?|ProxyRecSetting"
+  },
+  {
+    "id": "ftp",
+    "label": "相机 FTP 传输",
+    "status": "candidate",
+    "pattern": "Ftp[ _-]*(?:Transfer|Function|Server|ImgType|Target|Transferring|Execution|Result|Setting)|SendSelected[0-9A-Za-z]*Ftp|(?:Infra|Network|Service|Client)Ftp|libFtp"
+  },
+  {
+    "id": "anti-flicker",
+    "label": "防闪烁拍摄",
+    "status": "candidate",
+    "pattern": "Anti[ _-]*Flicker|Flicker[ _-]*(?:Shoot|Detect)"
+  },
+  {
+    "id": "raw-file-type",
+    "label": "RAW 文件类型",
+    "status": "candidate",
+    "pattern": "Raw[ _-]*File[ _-]*Type|Lossless[ _-]*Raw|Uncompressed[ _-]*Raw|Raw[ _-]*Uncompressed|RawCompression"
+  },
+  {
+    "id": "recall-custom-hold",
+    "label": "按住按键召回拍摄设置",
+    "status": "candidate",
+    "pattern": "Recall[ _-]*Shoot[ _-]*Set|Recall[ _-]*Custom[ _-]*Hold|Reg[ _.-]*Custom[ _-]*Shoot"
+  },
+  {
+    "id": "shutter-type",
+    "label": "静态照片快门类型",
+    "status": "candidate",
+    "pattern": "Still[ _-]*Shutter[ _-]*Type|Shutter[ _-]*Type[ _-]*Select"
+  },
+  {
+    "id": "movie-angle",
+    "label": "视频角度设置（含义待核查）",
+    "status": "candidate",
+    "pattern": "Movie[ _-]*Angle[ _-]*Setting|Shutter[ _-]*Angle"
+  },
+  {
+    "id": "high-frame-rate",
+    "label": "独立 HFR 模式",
+    "status": "candidate",
+    "pattern": "Hfr[ _-]*(?:ExpoMode|Setting)|(?:Movie[ _-]*)?(?:RecTiming|Framerate|PrioritySetting)[ _-]*Hfr|High[ _-]*Frame[ _-]*Rate"
+  },
+  {
+    "id": "external-raw",
+    "label": "外部 RAW 录制",
+    "status": "candidate",
+    "pattern": "External[ _-]*Raw[ _-]*(?:Record|Output)|Hdmi[ _-]*Raw[ _-]*(?:Record|Output)"
+  }
+]

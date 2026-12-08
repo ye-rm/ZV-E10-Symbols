@@ -1,0 +1,7 @@
+/Update_*.exe
+/ref_repo/
+/firmware/
+/work/
+/out/
+/.venv/
+__pycache__/
